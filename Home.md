@@ -1,7 +1,9 @@
 Welcome to the futurehack wiki!
 As we code along we are here documenting a detailed description of our vision to #MakeScienceGreatAgain
 
-<center>[[https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif| height = 400px ]]<center>
+<p align="center">
+  <img width="631" height="372" src="https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif">
+</p>
 
 As exemplified in this simulation scientific knowledge in a given field branches, creating a fractal tree structure. 
 Initially a "seed question" would represent a very general starting point and we can define different directions forking the seed into multiple "branches". 
