@@ -1,3 +1,3 @@
 Welcome to the futurehack wiki!
-As we code along we are here documenting a detailed description of our vision to #MakeScienceGreatAgain
+As we code along we are documenting here our vision of how to #MakeScienceGreatAgain
 ![SDG](https://github.com/SciDappSDG/futurehack/blob/master/SDG.png)
