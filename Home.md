@@ -2,7 +2,7 @@ Welcome to the futurehack wiki!
 As we code along we are here documenting a detailed description of our vision to #MakeScienceGreatAgain
 
 <p align="center">
-  <img width="631" height="372" src="https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif">
+  <img width="500" height="500" src="https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif">
 </p>
 
 As exemplified in this simulation scientific knowledge in a given field branches, creating a fractal tree structure. 
