@@ -3,4 +3,7 @@ As we code along we are here documenting a detailed description of our vision to
 
 <center>[[https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif| height = 400px ]]<center>
 
-[Tree of knowledge](https://github.com/SciDappSDG/futurehack/wiki/4.-The-%22fractal%22-nature-of-scientific-discovery)
+As exemplified in this simulation scientific knowledge in a given field branches, creating a fractal tree structure. 
+Initially a "seed question" would represent a very general starting point and we can define different directions forking the seed into multiple "branches". 
+On each branch the "leading edge" represents an open, unresolved problem that is governed using a simple smart contract class and a dual token mechanism for voting.
+We exemplify the discovery of a new drug through the provision of a scientific “audit” trail. 
