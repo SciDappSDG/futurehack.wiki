@@ -1,7 +1,7 @@
 SciĐApp should be open source and remain accessible for everyone as a truly decentralised DApp. 
 Commercial versions may be developed including specialised functionalities, including specialisations such as for pharma, engineering, etc. 
 
-**A market can emerge for the development of this type of "scientific browser and governance" software. **
+#A market can emerge for the development of this type of "scientific browser and governance" software. #
 
 * SciĐApp serves merely as an entry point to the underlying blockchain framework that governs data (through [IPFS](https://ipfs.io/)and metadata (through a blockchain such as [Ethereum](https://ethereum.org/). 
 
