@@ -8,9 +8,9 @@
 
 * Only members of the community that have already earned a substantial amount of "Reputation" are eligible for voting. 
 
-* "Reputation" is essentially "staked" as it can be lost in case of the community appeals against the vote of a contributor with sufficient "Reputation". 
+* "Reputation" is essentially "staked" as it can be lost in case of the community appeals against the vote of an identity. 
 
-* Although "wrong" commits can be seen as "spam" the incentive to do such is depreciated as "wrong" commits cost "Power" and per see will not earn "Reputation" through a public vote. 
+* Although "wrong" commits can be seen as "spam" the incentive to do such intentionally is depreciated as "wrong" commits cost "Power" and per see will not earn "Reputation" through a public vote. 
 
 * #Sybil attacks# are depreciated since only accounts with sufficient reproducible commits earn "Reputation" and thus gain "Power". 
 
