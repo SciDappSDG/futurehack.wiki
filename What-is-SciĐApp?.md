@@ -34,8 +34,7 @@ Not only the privileged, powerful economies that can afford to pay for access to
 In line with the [18 Global Goals of Sustainable Development](https://www.futureofhumanity.vision/) we work to make universal, uncensorable and immutable access to a database of human scientific knowledge possible. 
 
 If it works it permits to regain trust in science and create awareness of the problems we face today. 
-
-Every citizen should feel empowered to contribute to find solutions for them.
+Every citizen should feel empowered to contribute solutions.
 
 Lets Go!
 
