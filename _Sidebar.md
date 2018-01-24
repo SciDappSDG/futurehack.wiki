@@ -7,7 +7,7 @@
 - [The SciĐApp](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App)
 - [SciĐApp Smart Contract](https://github.com/SciDappSDG/futurehack/wiki/Flow-diagram-of-Sci%C4%90App-Smart-contracts)
 - [Token mechanics](https://github.com/SciDappSDG/futurehack/wiki/Token-mechanics)
-- [Malicious behavior](https://github.com/SciDappSDG/futurehack/wiki/Malicious-behaviour)
+- [Malicious behavior](https://github.com/SciDappSDG/futurehack/wiki/Preventing-malicious-behaviour)
 - [Does SciĐApp have a "product"?](https://github.com/SciDappSDG/futurehack/wiki/-Does-Sci%C4%90App-has-a-%22Product%22%3F)
 - [Funding, ICOs for science](https://github.com/SciDappSDG/futurehack/wiki/A-token-for-science-funding-&-ICOs-for-science%3F)
 - [SDG: The need for decentralised Open Data Infrastructures ](https://github.com/SciDappSDG/futurehack/wiki/-On-Open-Data-and-the-currently--infrastructure-of-the-internet)
