@@ -1,3 +1,4 @@
+- [Wiki Home](https://github.com/SciDappSDG/futurehack/wiki)
 ### SciĐApp Intro
 - [Introduction](https://github.com/SciDappSDG/futurehack/wiki/Introduction)
 - [The Team](https://github.com/SciDappSDG/futurehack/wiki/The-Team)
