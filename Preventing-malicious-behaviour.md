@@ -12,5 +12,5 @@
 
 * Although "wrong" commits can be seen as "spam" the incentive to do such intentionally is depreciated as "wrong" commits cost "Power" and per see will not earn "Reputation" through a public vote. 
 
-* #Sybil attacks# are depreciated since only accounts with sufficient reproducible commits earn "Reputation" and thus gain "Power". 
+* Sybil attacks are depreciated since only accounts with sufficient reproducible commits earn "Reputation" and thus gain "Power". 
 
