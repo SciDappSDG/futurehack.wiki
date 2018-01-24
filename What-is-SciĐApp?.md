@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1340" height="702" src="https://github.com/SciDappSDG/futurehack/blob/master/Mountain_BW.png">
+  <img width="650" height="350" src="https://github.com/SciDappSDG/futurehack/blob/master/Mountain_BW.png">
 </p>
 
 ### We are building a distributed scientific data management app that permits to deploy and search for scientific data in a third party independent manner. 
@@ -40,5 +40,5 @@ Every citizen should feel empowered to contribute to find solutions for them.
 Lets Go!
 
 <p align="center">
-  <img width="1620" height="428" src="https://github.com/SciDappSDG/futurehack/blob/master/Mountain_Color.png>
+  <img width="400" height="100" src="https://github.com/SciDappSDG/futurehack/blob/master/Mountain_Color.png>
 </p>
