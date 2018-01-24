@@ -1,8 +1,8 @@
 ### We need to establish a system that prevents malicious behaviour. Here's some of the logic of how tokens will disincentivise malicious behaviour.
 
-The token minting logic is designed as such that every month, in the absence of "Reputation", only enough "Power" tokens for up to 2 "commits" are generated and this amount is accumulating over time. 
+The token minting logic is designed as such that every month, in the absence of "Reputation", only enough "Power" tokens for up to 2 "commits" are generated and this amount is not accumulating over time. 
 
-With increasing reputation "Power" tokens are earned at a more frequent basis. 
+Only with increasing reputation "Power" tokens are earned at a more frequent basis. 
 
 Only reproducible "commits" can earn the "Reputation" token and only those that have already earned a substantial amount of "Reputation" are eligible for voting. 
 
