@@ -1,6 +1,7 @@
-<p align="center">
-  <img width="150" height="50" src="https://github.com/SciDappSDG/futurehack/blob/master/SmartContract.png">
+<p align="left">
+  <img width="100" height="50" src="https://github.com/SciDappSDG/futurehack/blob/master/SmartContract.png">
 </p>
+
 
 
 
