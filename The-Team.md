@@ -2,10 +2,10 @@
 
    +++ Gotthold Flaeschner +++ Martin Etzrodt +++ Denis Parfenov +++
 
-Gotthold, a physicist and Martin, a stem cell scientist are busy finishing off their PhDs and Postdoctoral training at ETH Zurich, respectively.  
+Gotthold, a physicist and Martin, a stem cell scientist are busy finishing off their PhD and Postdoctoral training at ETH Zurich, respectively.  
 
-Denis is an Open Data advocate and practitioner. 
+Denis is an Open Data advocate and practitioner from Ireland. He is a serving member of the [Open Data Governance Board of Ireland](http://www.per.gov.ie/en/open-data-governance-board/) and founder of [Open Knowledge Ireland](http://www.openknowledge.ie/). 
 
 The three agree on the inefficient structure of today's science communication that becomes increasingly an obstacle for innovation.
 
-The team met first at a hackathon in London in December 2017. After learning about this event, just 10 days before its start, they bootstrapped learning Solidity and rushed to Davos to bring their vision of an alternative, more efficient and inclusive system of scientific communication and attribution come to reality. 
+The team met first at a hackathon in London in December 2017. After learning about [Futurehack.io](https://futurehack.io/), just 10 days before its start, they bootstrapped learning Solidity and rushed to Davos to bring their vision of an alternative, more efficient and inclusive system of scientific communication and attribution come to reality. 
