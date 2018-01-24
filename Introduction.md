@@ -1,4 +1,4 @@
-<em><strong>A Distributed GitHub for Science</strong></em>
+<em><strong>"Sci DApp is a Distributed GitHub for Science"</strong></em>
 
 <p align="center">
   <img width="280" height="300" src="https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif">
