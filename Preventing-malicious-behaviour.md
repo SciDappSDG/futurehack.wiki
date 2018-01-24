@@ -4,7 +4,7 @@
 
 * Only with increasing "Reputation" tokens "Power" tokens are earned at a more frequent basis. 
 
-* Only "commits" that have been reproduced and been voted by the community as such can earn the "Reputation" token.
+* Only "commits" that have been reproduced and been voted by the community as "reproducible" can earn the "Reputation" token.
 
 * Only members of the community that have already earned a substantial amount of "Reputation" are eligible for voting. 
 
