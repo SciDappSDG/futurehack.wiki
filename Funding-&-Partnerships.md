@@ -1,6 +1,6 @@
 ## Funding and partnerships ##
 
-Initially SciDapp should be rolled out within institutions, industry or used for newly initiated scientific projects that aim to implement an Open Source Science approach. 
+Initially SciDapp should be rolled out within institutions or implemented in scientific consortia that aim to implement an Open Source Science approach. 
 
 The SciDapp team has a strong interest to make the DApp a reality. Below we share a roadmap of how we see the project proceed in the coming month. 
 
