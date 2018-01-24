@@ -4,7 +4,7 @@
 
 ###
 
-**Principle**
+**Progress of Science is a Merkle Tree**
 
 In this simulation scientific knowledge branches from an initial "seed question" as it progresses, creating a fractal tree structure. Red and green nodes represent unresolved and solved scientific problems, respectively. 
 
