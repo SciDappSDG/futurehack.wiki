@@ -1,6 +1,6 @@
-![](https://github.com/SciDappSDG/futurehack/blob/master/Goals.png)
-
 ## For whom is SciĐApp?
+
+![](https://github.com/SciDappSDG/futurehack/blob/master/Goals.png)
 
 * SciĐApp will be an open source tool that enables everyone to access decentralised stored open scientific data
 
