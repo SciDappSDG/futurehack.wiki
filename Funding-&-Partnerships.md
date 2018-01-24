@@ -4,9 +4,10 @@ Initially SciDapp should be rolled out within institutions, industry or used for
 
 The SciDapp team has a strong interest to make the DApp a reality. Below we share a roadmap of how we see the project proceed in the coming month. 
 
+
 ## Timeline ##
 
-* Coalition building (mainly Denis has already been able to secure partnerships across Europe)
+* Coalition building: We already have a network of institutions that are willing to support our initiative.
 
 	* University College Cork Library, Cork, Ireland;
 	* The British Library, London, UK;
