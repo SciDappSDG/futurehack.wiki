@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="280" height="300" src="https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif">
+  <img width="260" height="300" src="https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif">
 </p>
 
 ###
