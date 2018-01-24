@@ -4,7 +4,7 @@
   <img width="280" height="300" src="https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif">
 </p>
 
-The infrastructure for scientific discovery that is driving global innovation is outdated and failing. 
+## The infrastructure for scientific discovery that is driving global innovation is outdated and failing. 
 
 There is a high entry barrier to participate in scientific discovery for individuals and poorly developed economies. We are missing out on a large amount of human potential to address the global challenges we face today. 
 
