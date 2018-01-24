@@ -40,5 +40,5 @@ Every citizen should feel empowered to contribute to find solutions for them.
 Lets Go!
 
 <p align="center">
-  <img width="400" height="100" src="https://github.com/SciDappSDG/futurehack/blob/master/Mountain_Color.png>
+  <img width="600" height="150" src="https://github.com/SciDappSDG/futurehack/blob/master/Mountain_Color.png>"
 </p>
