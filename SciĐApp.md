@@ -1,4 +1,4 @@
-### We are building a distributed scientific data management app that permits to deploy scientific data in a third party independent manner and seamlessly track their dissemination, validation and utilization. 
+### We are building a distributed scientific data management app that permits to deploy and search for scientific data in a third party independent manner. The principles of decentralised ledger technologies permit to while seamlessly track the data's dissemination, validation and utilisation. 
 
 In essence SciĐApp is a distributed “GitHub for Science” that includes a blockchain and smart contract regulated governance mechanism.
 
