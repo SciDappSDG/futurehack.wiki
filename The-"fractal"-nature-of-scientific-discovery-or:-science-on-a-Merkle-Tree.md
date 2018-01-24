@@ -4,6 +4,8 @@
 
 ###
 
+**Decentralized**
+
 In this simulation scientific knowledge branches from an initial "seed question" as it progresses, creating a fractal tree structure. Red and green nodes represent unresolved and solved scientific problems, respectively. 
 
 As the "leading edge" advances increasingly more nodes turn green as consensus among the scientific community is reached. A single node can break up into an in principle unlimited amount of sub-branches. Every future scientific discovery is based on the "scientific truth" of their preceding nodes. Scientific discovery thus resembles the hash trees of a blockchain and we can establish a formal governance mechanism based on smart contracts to map the scientific discovery process.
