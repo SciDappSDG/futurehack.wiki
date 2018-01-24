@@ -1,7 +1,7 @@
 ### SciĐApp Intro
 - [Introduction](https://github.com/SciDappSDG/futurehack/wiki/Introduction)
 - [The Team](https://github.com/SciDappSDG/futurehack/wiki/The-Team)
-- [Fractal nature of Science ](https://github.com/SciDappSDG/futurehack/wiki/The-%22fractal%22-nature-of-scientific-discovery)
+- [Fractal Nature of Scientific Discovery ](https://github.com/SciDappSDG/futurehack/wiki/The-%22fractal%22-nature-of-Scientific-Discovery)
 - [SciĐApp Use Cases and Potential](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App-Use-Cases-and-Potential)
 - [What is SciĐApp?](https://github.com/SciDappSDG/futurehack/wiki/What-is-Sci%C4%90App%3F)
 - [For Whom is SciĐApp?](https://github.com/SciDappSDG/futurehack/wiki/For-whom-is-Sci%C4%90App%3F)
