@@ -1,8 +1,6 @@
 <p align="center">
-  <img width="631" height="700" src="https://github.com/SciDappSDG/futurehack/blob/master/Token_Mechanics_PNG">
+  <img width="440" height="600" src="https://github.com/SciDappSDG/futurehack/blob/master/Token_Mechanics_FINAL">
 </p>
-
-***
 
 
 We initially propose a dual-token mechanism that is governed by smart contracts. It aims at introducing a system of “checks and balances”. 
