@@ -1,4 +1,4 @@
-# We need to establish a system that prevents malicious behaviour. While the DApp only displays basic functionality we outline here some of the logic of how tokens will disincentivise malicious behaviour.
+### We need to establish a system that prevents malicious behaviour. While the DApp only displays basic functionality we outline here some of the logic of how tokens will disincentivise malicious behaviour.
 
 The token minting logic is designed as such that every month, in the absence of "Reputation", only enough "Power" tokens for up to 2 "commits" are generated and this amount is accumulating over time. 
 
