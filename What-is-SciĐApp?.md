@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="650" height="350" src="https://github.com/SciDappSDG/futurehack/blob/master/Mountain_BW.png">
+  <img width="700" height="350" src="https://github.com/SciDappSDG/futurehack/blob/master/Mountain_BW.png">
 </p>
 
 ### We are building a distributed scientific data management app that permits to deploy and search for scientific data in a third party independent manner. 
