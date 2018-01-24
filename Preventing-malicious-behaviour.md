@@ -2,9 +2,11 @@
 
 The token minting logic is designed as such that every month, in the absence of "Reputation", only enough "Power" tokens for up to 2 "commits" are generated and this amount is not accumulating over time. 
 
-Only with increasing reputation "Power" tokens are earned at a more frequent basis. 
+Only with increasing "Reputation" tokens "Power" tokens are earned at a more frequent basis. 
 
-Only reproducible "commits" can earn the "Reputation" token and only those that have already earned a substantial amount of "Reputation" are eligible for voting. 
+Only "commits" that have been reproduced and been voted by the community as such can earn the "Reputation" token.
+
+Only members of the community that have already earned a substantial amount of "Reputation" are eligible for voting. 
 
 "Reputation" is essentially "staked" as it can be lost in case of the community appeals against the vote of a contributor with sufficient "Reputation". 
 
