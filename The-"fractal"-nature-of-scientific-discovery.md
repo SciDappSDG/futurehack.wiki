@@ -18,7 +18,7 @@ The created ‘audit’ trails help understand the discovery process better, imp
 The discovery of the structure of DNA is a great example for a historical audit trail of scientific progress. 
 
 <p align="center">
-  <img width="778" height="624" src="https://github.com/SciDappSDG/futurehack/blob/master/DNA_Tree.png">
+  <img width="778" height="580" src="https://github.com/SciDappSDG/futurehack/blob/master/DNA_Tree.png">
 </p>
 
 
