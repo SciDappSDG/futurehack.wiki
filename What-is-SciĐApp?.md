@@ -30,7 +30,7 @@ During this hackathon we implemented a pilot version of SciĐApp focussing on th
 The [Ethereum Blockchain](https://github.com/ethereum) serves as the ledger in which we log “hashes” of the data and metadata stored on [IPFS](https://github.com/ipfs/ipfs) in an immutable and censorship resistant fashion. 
 
 ## "Smart" Contracts
-In order to formally establish a coherent audit trail of the scientific discovery we need a governance system that controls the input onto the chain. To this end we will be using smart contracts that can operate in combination with tokens to incentivise fair human behaviour and penalise malevolent actors.  
+In order to formally establish a coherent audit trail of the scientific discovery we need a governance system that controls the input and quality of commits onto the chain. To this end we designed token mechanics and smart contracts that incentivise fair human behaviour and penalise malevolent actors.  
 
 ## Third party independent, inclusive, trust-less attribution
 With the above tools at hand we can remove third parties that today hold up the scientific progress (e.g. scientific publisher cartels) and open up the system to be fully inclusive. 
