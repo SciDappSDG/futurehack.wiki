@@ -35,7 +35,7 @@ In order to formally establish a coherent audit trail of the scientific discover
 ## Third party independent, inclusive, trust-less attribution
 With the above tools at hand we can remove third parties that today hold up the scientific progress (e.g. scientific publisher cartels) and open up the system to be fully inclusive. 
 
-Every human should be able to take part in this process as witness and, it according to his abilities, as a contributor. 
+Every human should be able to take part in this process as witness and according to his abilities also as a contributor. 
 
 ## Alignment with the Goals of Sustainable Development
 Not only the privileged, powerful economies that can afford to pay for access to scientific databases and paywalled journals and the top academic funding and equipment should be able to contribute. 
