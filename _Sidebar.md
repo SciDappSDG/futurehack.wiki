@@ -4,7 +4,7 @@
 - [The Team](https://github.com/SciDappSDG/futurehack/wiki/The-Team)
 ###
 
-- [The SciĐApp](https://github.com/SciDappSDG/futurehack/wiki/-Sci%C4%90App)
+- [The SciĐApp](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App)
 - [SciĐApp Smart Contract](https://github.com/SciDappSDG/futurehack/wiki/Flow-diagram-of-Sci%C4%90App-Smart-contracts)
 - [Token mechanics](https://github.com/SciDappSDG/futurehack/wiki/Token-mechanics)
 - [Malicious behavior](https://github.com/SciDappSDG/futurehack/wiki/Malicious-behaviour)
