@@ -3,6 +3,7 @@
 - [The Team](https://github.com/SciDappSDG/futurehack/wiki/The-Team)
 - [Fractal nature of Science ](https://github.com/SciDappSDG/futurehack/wiki/The-%22fractal%22-nature-of-scientific-discovery)
 - [SciĐApp Use Cases and Potential](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App-Use-Cases-and-Potential)
+- [For Whom is SciĐApp](https://github.com/SciDappSDG/futurehack/wiki/For-whom-is-Sci%C4%90App%3F)
 ### How SciĐApp works
 - [The SciĐApp](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App)
 - [SciĐApp Smart Contract](https://github.com/SciDappSDG/futurehack/wiki/Flow-diagram-of-Sci%C4%90App-Smart-contracts)
