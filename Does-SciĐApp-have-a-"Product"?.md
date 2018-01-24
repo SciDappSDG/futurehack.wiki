@@ -3,8 +3,6 @@ Commercial versions may be developed including specialised functionalities, incl
 
 ### A market may emerge for the development of this type of "scientific browser and governance" software. ###
 
-* SciĐApp serves merely as an entry point to the underlying blockchain framework that governs data (through [IPFS](https://ipfs.io/)and metadata (through a blockchain such as [Ethereum](https://ethereum.org/). 
-
 * SciĐApp proposes a unique governance system that ensures commits to the IPFS are incentivised and controlled for their quality. 
 
 * Since SciĐApp is a decentralised app and runs on the [Ethereum](ethereum.org) blockchain anyone can copy the smart contract logic, redeploy it on the blockchain  or release different versions, including different mechanisms of governance. 
