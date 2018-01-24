@@ -15,6 +15,11 @@ Today, academic and industrial research suffers from a lack of incentives to ope
 
 An open discussion and consensus in the scientific community on core challenges, experimental design and best practice fostered by early sharing of results could transform the pace of innovation in research. To date it is unclear how this should be implemented in practice.
 
+Blockchains are globally distributed open and immutable transaction ledgers that provide a new means of addressing key issues such as transparent and censorship-resistant
+- attribution of data to the operator or machine that generated them
+- timestamping of data, methods, results and interpretations
+- financial incentivization
+
 If we get it right, a ["Blockchain for Science"](http://www.blockchainforscience.com/) will permit for the first time in human history to lay down a real time “audit trail” through the process of scientific discovery.  
 
 In the future Nobel prices may not be awarded to a small group of individuals, but to the immutable discovery trail of blockchain addresses that led to the ultimate breakthrough discovery. 
