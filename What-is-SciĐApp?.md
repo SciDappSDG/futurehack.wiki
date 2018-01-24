@@ -16,7 +16,7 @@ In the future Nobel prices may not be awarded to a small group of individuals, b
 ## Ethereum and the Interplanetary File System
 We here implemented a pilot version of SciĐApp focussing on the essential governance mechanisms. We use the [Ethereum Blockchain](https://github.com/ethereum) and the Interplanetary File System ([IPFS](https://github.com/ipfs/ipfs)).
 
-The [Ethereum Blockchain](https://github.com/ethereum) serves as the ledger in which we log “hashes” of the recorded data stored on ([IPFS](https://github.com/ipfs/ipfs)) in an immutable and censorship resistant fashion. 
+The [Ethereum Blockchain](https://github.com/ethereum) serves as the ledger in which we log “hashes” of the recorded data stored on [IPFS](https://github.com/ipfs/ipfs) in an immutable and censorship resistant fashion. 
 
 ## "Smart" Contracts
 In order to formally establish a coherent audit trail of the scientific discovery we need a governance system that controls the input onto the chain. To this end we will be using smart contracts that can operate in combination with tokens to incentivise fair human behaviour and penalise malevolent actors.  
