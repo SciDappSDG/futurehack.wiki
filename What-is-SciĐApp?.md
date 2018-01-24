@@ -13,20 +13,20 @@ If we get it right, a ["Blockchain for Science"](http://www.blockchainforscience
 
 In the future Nobel prices may not be awarded to a small group of individuals, but to the immutable discovery trail of blockchain addresses that led to the ultimate breakthrough discovery. 
 
-#Ethereum and the Interplanetary File System
+## Ethereum and the Interplanetary File System
 We here implemented a pilot version of SciĐApp focussing on the essential governance mechanisms. We use the [Ethereum Blockchain](https://github.com/ethereum) and the Interplanetary File System ([IPFS](https://github.com/ipfs/ipfs)).
 
 The [Ethereum Blockchain](https://github.com/ethereum) serves as the ledger in which we log “hashes” of the recorded data stored on ([IPFS](https://github.com/ipfs/ipfs)) in an immutable and censorship resistant fashion. 
 
-#Smart Contracts
+## "Smart" Contracts
 In order to formally establish a coherent audit trail of the scientific discovery we need a governance system that controls the input onto the chain. To this end we will be using smart contracts that can operate in combination with tokens to incentivise fair human behaviour and penalise malevolent actors.  
 
-#Third party independent, inclusive, trust-less attribution
+## Third party independent, inclusive, trust-less attribution
 With the above tools at hand we can remove third parties that today hold up the scientific progress (e.g. scientific publisher cartels) and open up the system to be fully inclusive. 
 
 Every human should be able to take part in this process as witness and, it according to his abilities, as a contributor. 
 
-# Alignment with the Goals of Sustainable Development
+## Alignment with the Goals of Sustainable Development
 Not only the privileged, powerful economies that can afford to pay for access to scientific databases and paywalled journals and the top academic funding and equipment should be able to contribute. 
 
 In line with the [18 Global Goals of Sustainable Development](https://www.futureofhumanity.vision/) we work to make universal, uncensorable and immutable access to a database of human scientific knowledge possible. 
