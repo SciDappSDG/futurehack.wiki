@@ -14,4 +14,4 @@
 ### SciĐApp implementation & roadmap
 - [Does SciĐApp have a "product"?](https://github.com/SciDappSDG/futurehack/wiki/Does-Sci%C4%90App-have-a-%22Product%22%3F)
 - [Funding, ICOs for science](https://github.com/SciDappSDG/futurehack/wiki/A-token-for-science-funding-&-ICOs-for-science%3F)
-- [Roadmap](https://github.com/SciDappSDG/futurehack/wiki/-Roadmap)
+- [Roadmap](https://github.com/SciDappSDG/futurehack/wiki/Funding-&-Partnerships)
