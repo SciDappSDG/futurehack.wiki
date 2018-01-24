@@ -1,7 +1,7 @@
 ## Smart contract 'class'
 
 <p align="left">
-  <img width="80" height="50" src="https://github.com/SciDappSDG/futurehack/blob/master/SmartContract.png">
+  <img width="180" height="100" src="https://github.com/SciDappSDG/futurehack/blob/master/SmartContract.png">
 </p>
 
 
