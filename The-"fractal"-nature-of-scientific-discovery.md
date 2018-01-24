@@ -12,11 +12,16 @@ As the "leading edge" advances increasingly more nodes turn green as consensus a
  
 The created ‘audit’ trails help understand the discovery process better, improve attribution of scientific contributions and serve as an orientation guiding the next logical step to make. 
 ###
+
+**Use cases for "scientfic audit trails"**
+
 We may display the discovery of the structure of DNA as a historical audit trail emerging from numerous other fields that emerged during this time. 
 
 <p align="center">
   <img width="778" height="624" src="https://github.com/SciDappSDG/futurehack/blob/master/DNA_Tree.png">
 </p>
+
+
 
 ***
 In the future audit trails may serve to fairly weight the contributions that led a discovery. In case of a novel drug a licensing model that  this way  "winner-takes it all" blocking patents that today prevent development of the most optimal solutions as the ingredients to this are locked up in different pharma "silos" are prevented.
