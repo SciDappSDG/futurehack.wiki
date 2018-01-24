@@ -13,7 +13,7 @@ As the "leading edge" advances increasingly more nodes turn green as consensus a
 The created ‘audit’ trails help understand the discovery process better, improve attribution of scientific contributions and serve as an orientation guiding the next logical step to make. 
 ###
 
-**Use cases for "scientfic audit trails"**
+**Use cases for "scientific audit trails"**
 
 We may display the discovery of the structure of DNA as a historical audit trail emerging from numerous other fields that emerged during this time. 
 
