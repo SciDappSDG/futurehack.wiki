@@ -1,14 +1,14 @@
 ### SciĐApp
-- [Fractal nature of Science ](https://github.com/SciDappSDG/futurehack/wiki/-The-%22fractal%22-nature-of-scientific-discovery-or:-science-on-a-Merkle-Tree)
-- [Introduction](https://github.com/SciDappSDG/futurehack/wiki/-The-Pitch)
-- [The Team](https://github.com/SciDappSDG/futurehack/wiki/-The-Team)
+- [Fractal nature of Science ](https://github.com/SciDappSDG/futurehack/wiki/The-%22fractal%22-nature-of-scientific-discovery-or:-science-on-a-Merkle-Tree)
+- [Introduction](https://github.com/SciDappSDG/futurehack/wiki/The-Pitch)
+- [The Team](https://github.com/SciDappSDG/futurehack/wiki/The-Team)
 ###
 
 - [The SciĐApp](https://github.com/SciDappSDG/futurehack/wiki/-Sci%C4%90App)
-- [SciĐApp Smart Contract](https://github.com/SciDappSDG/futurehack/wiki/-Flow-diagram-of-Sci%C4%90App-Smart-contracts)
-- [Token mechanics](https://github.com/SciDappSDG/futurehack/wiki/-Token-mechanics)
-- [Malicious behavior](https://github.com/SciDappSDG/futurehack/wiki/-Malicious-behaviour)
+- [SciĐApp Smart Contract](https://github.com/SciDappSDG/futurehack/wiki/Flow-diagram-of-Sci%C4%90App-Smart-contracts)
+- [Token mechanics](https://github.com/SciDappSDG/futurehack/wiki/Token-mechanics)
+- [Malicious behavior](https://github.com/SciDappSDG/futurehack/wiki/Malicious-behaviour)
 - [Does SciĐApp have a "product"?](https://github.com/SciDappSDG/futurehack/wiki/-Does-Sci%C4%90App-has-a-%22Product%22%3F)
-- [Funding, ICOs for science](https://github.com/SciDappSDG/futurehack/wiki/-A-token-for-science-funding-&-ICOs-for-science%3F)
+- [Funding, ICOs for science](https://github.com/SciDappSDG/futurehack/wiki/A-token-for-science-funding-&-ICOs-for-science%3F)
 - [SDG: The need for decentralised Open Data Infrastructures ](https://github.com/SciDappSDG/futurehack/wiki/-On-Open-Data-and-the-currently--infrastructure-of-the-internet)
 - [Implementation](https://github.com/SciDappSDG/futurehack/wiki/-Roadmap)
