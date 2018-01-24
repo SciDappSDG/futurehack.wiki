@@ -1,6 +1,8 @@
 ![](https://github.com/SciDappSDG/futurehack/blob/master/SciDapp_Team2.png)
 
-   +++ Gotthold Flaeschner +++ Martin Etzrodt +++ Denis Parfenov +++
+   
+## Who we are ##
++++ Gotthold Flaeschner +++ Martin Etzrodt +++ Denis Parfenov +++
 
 Gotthold, a physicist and Martin, a stem cell scientist are busy finishing off their PhD and Postdoctoral training at [ETH Zurich](https://www.ethz.ch/en.html), respectively.  
 
