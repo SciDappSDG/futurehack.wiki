@@ -6,7 +6,7 @@
 
 SciDapp code documentation can be found here. ! Needs to be added!
 
-**All scientific discovery is more than the result of work of a single human being, but is build on top of the work and discoveries of thousands of other individuals.** 
+**All scientific discovery is more than the result of work of a single human being, but it builds on top of the work and discoveries of thousands of other individuals.** 
 
 If we get it right, a ["Blockchain for Science"](http://www.blockchainforscience.com/) will permit for the first time in human history to lay down a real time “audit trail” through the process of scientific discovery.  
 
