@@ -36,4 +36,6 @@ Trusted and immutable audit trails also enable new ways of collaboration as cont
   <img width="724" height="463" src="https://github.com/SciDappSDG/futurehack/blob/master/LeukemiaResearch_Audit_Trail.png">
 </p>
 
-The licensing of a novel drug that currently works as a "the winner-takes it all" race for securing the blocking patent could be replaced by a truly collaborative, open source effort. Every contributor can rest assured that when the drug is licensed the contributors'  effort will have been logged and rewards can be distributed proportionally. It is at the choice and capacity of the contributors to create the best teams competing for the most number of reproducible and impactful commits to the SciDapp - essentially a "GitHub for Science". 
+The licensing of a novel drug that currently works as a "the winner-takes it all" race for securing the blocking patent could be replaced by a truly collaborative, open source effort. Every contributor can rest assured that when the drug is licensed the contributors'  effort will have been logged and rewards can be distributed proportionally. 
+
+It is at the choice and capacity of the contributors to create the best teams competing for the most number of reproducible and impactful commits to the SciDapp - essentially a "GitHub for Science". 
