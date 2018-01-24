@@ -10,6 +10,7 @@ We initially propose a dual-token mechanism that is governed by smart contracts.
 The two tokens differ in their functionality:
 
 **Power**
+
 “Power” is a transferable token that serves as “scientific asset” within the DApp. 
 It mostly resembles an internal currency that serves to settle ‘transactions’ among participants of the SciĐApp and needs to be paid for interacting with SciĐApp.
 
@@ -27,6 +28,7 @@ This ensures everyone can join at first.
 
 
 **Reputation**
+
 “Reputation” is a non-transferrable token. As the name states, it reflects scientific reputation of an SciĐApp identity. 
 
 * Reputation can be earned when a “commit” to the SciĐApp has been successfully reproduced and voted for. 
