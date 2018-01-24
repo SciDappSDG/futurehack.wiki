@@ -1,4 +1,5 @@
-Add HERE link to documentation of the code.
+For detailed description of how to run the DApp check here: 
+[README](https://github.com/SciDappSDG/futurehack/blob/master/README.md)
 
 
 [Token mechanics](https://github.com/SciDappSDG/futurehack/wiki/Flow-diagram-of-Sci%C4%90App-Smart-contracts)
