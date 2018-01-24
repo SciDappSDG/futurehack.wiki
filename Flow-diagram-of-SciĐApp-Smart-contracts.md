@@ -1,11 +1,11 @@
-**Smart contract 'class'
+## Smart contract 'class'
 
 <p align="left">
   <img width="100" height="50" src="https://github.com/SciDappSDG/futurehack/blob/master/SmartContract.png">
 </p>
 
 
-**SciDapp Flow
+## SciDapp Flow
 
 
 <p align="left">
