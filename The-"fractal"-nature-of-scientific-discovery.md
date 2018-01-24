@@ -25,9 +25,10 @@ The discovery of the structure of DNA is a great example for a historical audit 
 **The Future of Scientific Collaboration**
 
 In the future audit trails will be created in real time. They can serve as reliable guideposts for science. 
+
 Imagine your are lost on mountain top with no vision around. A simple GPS tracker on your smart phone can help you regain orientation by displaying on a map where you have been before and thus you can understand where to go next. 
 
-SciDapp audit trails will enable the same for science. Instead of poking through endless [google scholar](https://scholar.google.ch/)google scholar and [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) searches anyone can rest assured to contribute to the "leading edge" of discovery it a given field. 
+SciDapp audit trails will enable the same for science. Instead of poking through endless [google scholar](https://scholar.google.ch/) and [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) searches anyone can rest assured to contribute to the "leading edge" of discovery in a given field. 
 
 Trusted and immutable audit trails also enable new ways of collaboration as contributions can be fairly weighted in on the path of discovery. 
 
