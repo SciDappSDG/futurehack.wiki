@@ -1,6 +1,6 @@
 ## For whom is SciĐApp?
 
-* SciĐApp will be an open source tool that enables everyone to access to decentralised stored open scientific data
+* SciĐApp will be an open source tool that enables everyone to access decentralised stored open scientific data
 
 * Everyone can take part in the process of scientific discovery. 
 
