@@ -11,7 +11,9 @@
 ## Status
 **All scientific discovery is more than the result of work of a single human being, but it builds on top of the work and discoveries of thousands of other individuals.** 
 
-Today, academic and industrial research suffers from a lack of incentives to openly and timely share research data. A winner-takes-it-all environment for both high impact scientific publications and profitable patents hinders cooperation. Redundancies and poorly structured, small scale research efforts, often lacking reproducibility are the result. An open discussion and consensus in the scientific community on core challenges, experimental design and best practice fostered by early sharing of results could transform the pace of innovation in biomedical research. To date it is unclear how this should be implemented in practice.
+Today, academic and industrial research suffers from a lack of incentives to openly and timely share research data. A winner-takes-it-all environment for both high impact scientific publications and profitable patents hinders cooperation. Redundancies and poorly structured, small scale research efforts, often lacking reproducibility are the result. 
+
+An open discussion and consensus in the scientific community on core challenges, experimental design and best practice fostered by early sharing of results could transform the pace of innovation in research. To date it is unclear how this should be implemented in practice.
 
 If we get it right, a ["Blockchain for Science"](http://www.blockchainforscience.com/) will permit for the first time in human history to lay down a real time “audit trail” through the process of scientific discovery.  
 
