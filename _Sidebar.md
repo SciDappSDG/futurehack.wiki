@@ -6,7 +6,7 @@
 - [What is SciĐApp?](https://github.com/SciDappSDG/futurehack/wiki/What-is-Sci%C4%90App%3F)
 - [For Whom is SciĐApp?](https://github.com/SciDappSDG/futurehack/wiki/For-whom-is-Sci%C4%90App%3F)
 ### How SciĐApp works
-- [The SciĐApp](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App)
+- [SciĐApp Code](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App)
 - [SciĐApp Smart Contract](https://github.com/SciDappSDG/futurehack/wiki/Flow-diagram-of-Sci%C4%90App-Smart-contracts)
 - [SciĐApp Token mechanics](https://github.com/SciDappSDG/futurehack/wiki/Token-mechanics)
 - [Preventing Malicious behaviour](https://github.com/SciDappSDG/futurehack/wiki/Preventing-malicious-behaviour)
