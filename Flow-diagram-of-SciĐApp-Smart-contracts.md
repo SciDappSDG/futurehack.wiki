@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="631" height="372" src="https://github.com/SciDappSDG/futurehack/blob/master/SmartContract.png">
+  <img width="30" height="15" src="https://github.com/SciDappSDG/futurehack/blob/master/SmartContract.png">
 </p>
 
 
