@@ -1,5 +1,5 @@
 ### SciĐApp Intro
-- [Introduction](https://github.com/SciDappSDG/futurehack/wiki/The-Pitch)
+- [Introduction](https://github.com/SciDappSDG/futurehack/wiki/Introduction)
 - [The Team](https://github.com/SciDappSDG/futurehack/wiki/The-Team)
 - [Fractal nature of Science ](https://github.com/SciDappSDG/futurehack/wiki/The-%22fractal%22-nature-of-scientific-discovery)
 ### How SciĐApp works
