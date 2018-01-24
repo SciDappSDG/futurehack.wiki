@@ -6,6 +6,6 @@
 
 
 <p align="center">
-  <img width="631" height="372" src="https://github.com/SciDappSDG/futurehack/blob/master/SciDapp_Flow.png">
+  <img width="631" height="372" src="https://github.com/SciDappSDG/futurehack/blob/master/Davos_Flow_FINAL">
 </p>
 
