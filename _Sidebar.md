@@ -5,6 +5,7 @@
 - [SciĐApp Use Cases and Potential](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App-Use-Cases-and-Potential)
 - [What is SciĐApp?](https://github.com/SciDappSDG/futurehack/wiki/What-is-Sci%C4%90App%3F)
 - [For Whom is SciĐApp?](https://github.com/SciDappSDG/futurehack/wiki/For-whom-is-Sci%C4%90App%3F)
+- [SDG: On the need for decentralised Open Data Infrastructures ](https://github.com/SciDappSDG/futurehack/wiki/On-Open-Data-and-the-currently--infrastructure-of-the-internet)
 ### How SciĐApp works
 - [SciĐApp Code](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App)
 - [SciĐApp Smart Contract](https://github.com/SciDappSDG/futurehack/wiki/Flow-diagram-of-Sci%C4%90App-Smart-contracts)
@@ -13,5 +14,4 @@
 ### SciĐApp implementation & roadmap
 - [Does SciĐApp have a "product"?](https://github.com/SciDappSDG/futurehack/wiki/Does-Sci%C4%90App-have-a-%22Product%22%3F)
 - [Funding, ICOs for science](https://github.com/SciDappSDG/futurehack/wiki/A-token-for-science-funding-&-ICOs-for-science%3F)
-- [SDG: The need for decentralised Open Data Infrastructures ](https://github.com/SciDappSDG/futurehack/wiki/-On-Open-Data-and-the-currently--infrastructure-of-the-internet)
 - [Roadmap](https://github.com/SciDappSDG/futurehack/wiki/-Roadmap)
