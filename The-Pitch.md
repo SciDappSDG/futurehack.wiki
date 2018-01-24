@@ -1,5 +1,8 @@
 <em><strong>A Distributed GitHub for Science</strong></em>
 
+<p align="center">
+  <img width="280" height="300" src="https://github.com/SciDappSDG/futurehack/blob/master/EinApfelBaum.gif">
+</p>
 
 The infrastructure for scientific discovery that is driving global innovation is outdated and failing. 
 
