@@ -22,8 +22,8 @@ The discovery of the structure of DNA is a great example for a historical audit 
 </p>
 
 
+**The Future of Scientific Collaboration**
 
-***
 In the future audit trails will be created in real time. They can serve as reliable guideposts for science. 
 Imagine your are lost on mountain top with no vision around. A simple GPS tracker on your smart phone can help you regain orientation by displaying on a map where you have been before and thus you can understand where to go next. 
 
