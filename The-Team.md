@@ -4,9 +4,9 @@
 ## Who we are ##
 <p style="text-align: center;"> +++ Denis Parfenov  +++ Martin Etzrodt +++ Gotthold Flaeschner +++ </p>
 
-Gotthold, a physicist and Martin, a stem cell scientist are busy finishing off their PhD and Postdoctoral training at [ETH Zurich](https://www.ethz.ch/en.html), respectively.  
-
 Denis is an Open Data advocate and practitioner from Ireland. He is a serving member of the [Open Data Governance Board of Ireland](http://www.per.gov.ie/en/open-data-governance-board/) and founder of [Open Knowledge Ireland](http://www.openknowledge.ie/). 
+
+Gotthold, a physicist and Martin, a stem cell scientist are busy finishing off their PhD and Postdoctoral training at [ETH Zurich](https://www.ethz.ch/en.html), respectively.  
 
 The three agree on the inefficient structure of today's science communication that becomes increasingly an obstacle for innovation.
 
