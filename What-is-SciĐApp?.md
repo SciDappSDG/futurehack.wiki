@@ -27,7 +27,7 @@ In the future [Nobel prices](https://github.com/SciDappSDG/futurehack/wiki/Sci%C
 ## Ethereum and the Interplanetary File System
 During this hackathon we implemented a pilot version of SciĐApp focussing on the essential governance mechanisms based on tokens and smart contracts. We use the [Ethereum Blockchain](https://github.com/ethereum) and the Interplanetary File System ([IPFS](https://github.com/ipfs/ipfs)).
 
-The [Ethereum Blockchain](https://github.com/ethereum) serves as the ledger in which we log “hashes” of the recorded data stored on [IPFS](https://github.com/ipfs/ipfs) in an immutable and censorship resistant fashion. 
+The [Ethereum Blockchain](https://github.com/ethereum) serves as the ledger in which we log “hashes” of the data and metadata stored on [IPFS](https://github.com/ipfs/ipfs) in an immutable and censorship resistant fashion. 
 
 ## "Smart" Contracts
 In order to formally establish a coherent audit trail of the scientific discovery we need a governance system that controls the input onto the chain. To this end we will be using smart contracts that can operate in combination with tokens to incentivise fair human behaviour and penalise malevolent actors.  
