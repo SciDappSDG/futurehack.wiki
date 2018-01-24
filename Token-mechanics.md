@@ -3,7 +3,7 @@
 </p>
 
 
-We initially propose a dual-token mechanism that is governed by smart contracts. It aims at introducing a system of “checks and balances”. 
+**We initially propose a dual-token mechanism that is governed by smart contracts. It aims at introducing a system of “checks and balances”. **
 
 The two tokens differ in their functionality:
 
