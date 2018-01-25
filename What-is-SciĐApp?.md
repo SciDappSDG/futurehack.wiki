@@ -22,7 +22,7 @@ Blockchains are globally distributed open and immutable transaction ledgers that
 
 If we get it right, a ["Blockchain for Science"](http://www.blockchainforscience.com/) will permit for the first time in human history to lay down a real time “audit trail” through the process of scientific discovery.  
 
-In the future [Nobel prices](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App-Use-Cases-and-Potential) may not be awarded to a small group of individuals, but to the immutable discovery trail of blockchain addresses that led to the ultimate breakthrough discovery. 
+In the future [Nobel prizes](https://github.com/SciDappSDG/futurehack/wiki/Sci%C4%90App-Use-Cases-and-Potential) may not be awarded to a small group of individuals, but to the immutable discovery trail of blockchain addresses that led to the ultimate breakthrough discovery. 
 
 ## Ethereum and the Interplanetary File System
 During this hackathon we implemented a pilot version of SciĐApp focussing on the essential governance mechanisms based on tokens and smart contracts. We use the [Ethereum Blockchain](https://github.com/ethereum) and the Interplanetary File System ([IPFS](https://github.com/ipfs/ipfs)).
